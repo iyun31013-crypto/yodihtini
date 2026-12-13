@@ -1,11 +1,7 @@
-
-/*
-페이지: 일본 만화 작가 탐색기
-만든 사람: 이름(GitHub 아이디)
-맡은 기능: 일본 만화 검색 및 작가의 다른 작품 검색
-사용 API: Google Books API
-키 이름: GOOGLE_BOOKS_KEY
-*/
+/* 페이지: 플러스원(pages/yodihtini/index.html)   만든 사람: 김재호(yodihtini)
+   맡은 기능: 플러스원 페이지(쓰는 API: GOOGLE BOOKS API, GOOGLE_BOOKS_KEY)
+   수업 밖 문법: 없음(있으면 그 줄 위에 // 출처: 주석)
+   생성형 AI 사용 기록: 없음 / 있으면 내 사이트 README.md의 생성형 AI 사용 내역에 */
 
 // HTML에 표시할 외부 데이터 안전 처리
 function escapeHTML(value) {
