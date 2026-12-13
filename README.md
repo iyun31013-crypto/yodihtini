@@ -11,10 +11,10 @@
 ## 페이지
 | 페이지 | 파일 | 보여 주는 것 |
 |---|---|---|
-| 보드 | index.html, board.js, board.css | |
-| 박스오피스 | boxoffice.html, boxoffice.js, boxoffice.css | |
+| 보드 | index.html, board.js, board.css |지금 상영중인 영화를 검색, 찜 |
+| 박스오피스 | boxoffice.html, boxoffice.js, boxoffice.css | kobis의 일별 박스오피스 순위를 집계한 메뉴|
 | 상세 | detail.html, detail.js, detail.css | |
-| 플러스원 | pages/yodihtini/ | |
+| 플러스원 | pages/yodihtini/ |만화를 검색하면 작가의 다른 작품을 살펴볼 수 있는 메뉴 |
 
 ## 사용 API
 | API | 제공기관 | 대표 요청 주소(키 자리는 KEY) | 키 이름 | 쓰는 페이지 |
